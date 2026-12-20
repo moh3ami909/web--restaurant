@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/moh3ami909/web--restaurant.git/static/css/main.b4367bf7.css",
-    "main.js": "/moh3ami909/web--restaurant.git/static/js/main.d3f13c40.js",
-    "index.html": "/moh3ami909/web--restaurant.git/index.html",
-    "main.b4367bf7.css.map": "/moh3ami909/web--restaurant.git/static/css/main.b4367bf7.css.map",
-    "main.d3f13c40.js.map": "/moh3ami909/web--restaurant.git/static/js/main.d3f13c40.js.map"
+    "main.css": "/web--restaurant/static/css/main.b4367bf7.css",
+    "main.js": "/web--restaurant/static/js/main.d3f13c40.js",
+    "index.html": "/web--restaurant/index.html",
+    "main.b4367bf7.css.map": "/web--restaurant/static/css/main.b4367bf7.css.map",
+    "main.d3f13c40.js.map": "/web--restaurant/static/js/main.d3f13c40.js.map"
   },
   "entrypoints": [
     "static/css/main.b4367bf7.css",
